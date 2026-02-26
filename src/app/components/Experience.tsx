@@ -45,12 +45,23 @@ const experiences = [
   },
 ];
 
+const MD_BREAKPOINT = 768;
+
 export function Experience() {
   const gridRef = useRef<HTMLDivElement>(null);
   const [maxCardHeight, setMaxCardHeight] = useState<number | null>(null);
+  const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const checkViewport = () => setIsDesktop(window.innerWidth >= MD_BREAKPOINT);
+    checkViewport();
+    window.addEventListener('resize', checkViewport);
+    return () => window.removeEventListener('resize', checkViewport);
+  }, []);
 
   useEffect(() => {
     const syncHeight = () => {
+      if (window.innerWidth < MD_BREAKPOINT) return;
       const grid = gridRef.current;
       if (!grid) return;
       const articles = grid.querySelectorAll('article');
@@ -98,8 +109,8 @@ export function Experience() {
             return (
               <ScrollReveal key={index} delay={index * 80} className="h-full">
                 <article
-                  className="h-full bg-white rounded-[12px] p-6 md:p-8 shadow-md hover:shadow-lg transition-all duration-300 border border-[var(--border)] flex flex-col gap-4 animate-radius"
-                  style={maxCardHeight != null ? { minHeight: maxCardHeight } : undefined}
+                  className="h-full min-h-0 bg-white rounded-[12px] p-4 sm:p-6 md:p-8 shadow-md hover:shadow-lg transition-all duration-300 border border-[var(--border)] flex flex-col gap-3 sm:gap-4 animate-radius"
+                  style={isDesktop && maxCardHeight != null ? { minHeight: maxCardHeight } : undefined}
                 >
                   <div className="flex items-start gap-4 flex-shrink-0">
                     <div
@@ -109,7 +120,7 @@ export function Experience() {
                       <Icon className="w-6 h-6 text-[var(--primary)]" />
                     </div>
                     <div className="min-w-0 flex-1 space-y-0.5">
-                      <h3 className="font-['Inter'] font-bold text-lg text-[var(--foreground)] leading-tight tracking-tight">
+                      <h3 className="font-['Inter'] font-bold text-base sm:text-lg text-[var(--foreground)] leading-tight tracking-tight">
                         {exp.title}
                       </h3>
                       <p className="font-['Inter'] font-medium text-sm text-[var(--foreground)]/95">
@@ -123,11 +134,13 @@ export function Experience() {
                     </div>
                   </div>
 
-                  <p className="font-['Inter'] text-[var(--muted-foreground)] text-sm leading-relaxed line-clamp-4 flex-shrink-0">
+                  <p className="font-['Inter'] text-[var(--muted-foreground)] text-sm leading-relaxed md:line-clamp-4 flex-shrink-0">
                     {exp.description}
                   </p>
 
-                  <div className="mt-auto flex-shrink-0">
+                  <div className="flex-1 min-h-0 hidden md:block" aria-hidden="true" />
+
+                  <div className="flex-shrink-0 md:mt-auto">
                     <p className="font-['Inter'] text-xs font-medium text-[var(--muted-foreground)] uppercase tracking-wide mb-2">
                       Skills
                     </p>
