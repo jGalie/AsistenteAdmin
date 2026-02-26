@@ -1,0 +1,2 @@
+Coloca aquí tu imagen del hero con el nombre: hero.png
+Así se mostrará en la sección principal de la landing (Umara Nails).
