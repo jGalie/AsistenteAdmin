@@ -1,4 +1,5 @@
 import { Calendar, UserCheck, Sparkles, Package } from 'lucide-react';
+import { ScrollReveal } from './ScrollReveal';
 
 export function AboutMe() {
   const points = [
@@ -27,27 +28,29 @@ export function AboutMe() {
   return (
     <section id="about" className="py-20 px-4 md:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <div className="inline-block px-4 py-2 bg-[var(--rose-powder-soft)] rounded-[12px] mb-4">
-            <p className="text-sm font-['Inter'] text-[var(--primary)]">Perfil profesional</p>
+        <ScrollReveal>
+          <div className="text-center mb-16">
+            <div className="inline-block px-4 py-2 bg-[var(--rose-powder-soft)] rounded-[12px] mb-4 animate-radius">
+              <p className="text-sm font-['Inter'] text-[var(--primary)]">Perfil profesional</p>
+            </div>
+            <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl text-[var(--foreground)] mb-4">
+              Perfil Profesional
+            </h2>
+            <p className="font-['Inter'] text-lg text-[var(--muted-foreground)] max-w-2xl mx-auto">
+              Organización, responsabilidad y conocimiento del rubro belleza para sumar al equipo.
+            </p>
           </div>
-          <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl text-[var(--foreground)] mb-4">
-            Perfil Profesional
-          </h2>
-          <p className="font-['Inter'] text-lg text-[var(--muted-foreground)] max-w-2xl mx-auto">
-            Organización, responsabilidad y conocimiento del rubro belleza para sumar al equipo.
-          </p>
-        </div>
+        </ScrollReveal>
 
         <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {points.map((item, i) => {
             const Icon = item.icon;
             return (
-              <div
-                key={i}
-                className="flex gap-4 p-6 bg-[var(--nude-50)] rounded-[12px] border border-[var(--border)] hover:shadow-md transition-shadow"
-              >
-                <div className="flex-shrink-0 w-12 h-12 bg-[var(--rose-100)] rounded-[12px] flex items-center justify-center">
+              <ScrollReveal key={i} delay={i * 80}>
+                <div
+                  className="flex gap-4 p-6 bg-[var(--nude-50)] rounded-[12px] border border-[var(--border)] hover:shadow-md transition-shadow animate-radius"
+                >
+                  <div className="flex-shrink-0 w-12 h-12 bg-[var(--rose-100)] rounded-[12px] flex items-center justify-center animate-radius">
                   <Icon className="w-6 h-6 text-[var(--primary)]" />
                 </div>
                 <div>
@@ -59,6 +62,7 @@ export function AboutMe() {
                   </p>
                 </div>
               </div>
+              </ScrollReveal>
             );
           })}
         </div>

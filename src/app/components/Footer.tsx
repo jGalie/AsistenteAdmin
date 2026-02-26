@@ -1,8 +1,11 @@
+import { ScrollReveal } from './ScrollReveal';
+
 export function Footer() {
   return (
     <footer className="bg-[var(--foreground)] text-white py-12 px-4 md:px-8">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col items-center justify-center text-center space-y-4">
+        <ScrollReveal>
+          <div className="flex flex-col items-center justify-center text-center space-y-4">
           <h3 className="font-['Playfair_Display'] text-2xl">Julieta Gauna</h3>
           <p className="font-['Inter'] text-gray-300 max-w-md">
             Postulación administrativa — Organización, atención al cliente y conocimiento técnico en servicios de uñas.
@@ -12,7 +15,8 @@ export function Footer() {
               © 2026
             </p>
           </div>
-        </div>
+          </div>
+        </ScrollReveal>
       </div>
     </footer>
   );

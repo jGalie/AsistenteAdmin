@@ -32,14 +32,14 @@ export function Hero() {
               href="https://wa.me/543795031464"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-4 bg-[var(--primary)] text-white rounded-[12px] font-['Inter'] font-medium transition-all duration-[280ms] ease-out hover:bg-[var(--gold-300)] hover:shadow-lg hover:scale-[1.02] flex items-center justify-center gap-2"
+              className="px-8 py-4 bg-[var(--primary)] text-white rounded-[12px] font-['Inter'] font-medium transition-all duration-[280ms] ease-out hover:bg-[var(--gold-300)] hover:shadow-lg hover:scale-[1.02] flex items-center justify-center gap-2 animate-radius"
             >
               <Mail className="w-5 h-5" />
               Contactarme
             </a>
             <button
               onClick={() => scrollToSection('experience')}
-              className="px-8 py-4 bg-white text-[var(--primary)] border-2 border-[var(--primary)] rounded-[12px] font-['Inter'] font-medium transition-all duration-[280ms] ease-out hover:bg-[var(--rose-50)] hover:shadow-lg hover:scale-[1.02] flex items-center justify-center gap-2"
+              className="px-8 py-4 bg-white text-[var(--primary)] border-2 border-[var(--primary)] rounded-[12px] font-['Inter'] font-medium transition-all duration-[280ms] ease-out hover:bg-[var(--rose-50)] hover:shadow-lg hover:scale-[1.02] flex items-center justify-center gap-2 animate-radius"
             >
               <Briefcase className="w-5 h-5" />
               Ver experiencia
@@ -48,7 +48,7 @@ export function Hero() {
         </div>
 
         <div className="relative">
-          <div className="relative rounded-[12px] overflow-hidden shadow-2xl">
+          <div className="relative rounded-[12px] overflow-hidden shadow-2xl animate-radius">
             <ImageWithFallback
               src="/hero.png"
               alt="Candidata administrativa - buena presencia y estilo profesional"
