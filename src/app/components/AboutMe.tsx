@@ -26,17 +26,17 @@ export function AboutMe() {
   ];
 
   return (
-    <section id="about" className="py-20 px-4 md:px-8 bg-white">
+    <section id="about" className="py-20 px-4 md:px-8">
       <div className="max-w-7xl mx-auto">
         <ScrollReveal>
           <div className="text-center mb-16">
-            <div className="inline-block px-4 py-2 bg-[var(--rose-powder-soft)] rounded-[12px] mb-4 animate-radius">
-              <p className="text-sm font-['Inter'] text-[var(--primary)]">Perfil profesional</p>
+            <div className="inline-block px-4 py-2 chip-skill mb-4">
+              <p className="text-sm font-['Inter'] font-medium">Perfil profesional</p>
             </div>
-            <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl text-[var(--foreground)] mb-4">
+            <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 font-semibold">
               Perfil Profesional
             </h2>
-            <p className="font-['Inter'] text-lg text-[var(--muted-foreground)] max-w-2xl mx-auto">
+            <p className="font-['Inter'] text-lg text-[#D1E7E3] max-w-2xl mx-auto">
               Organización, responsabilidad y conocimiento del rubro belleza para sumar al equipo.
             </p>
           </div>
@@ -47,21 +47,19 @@ export function AboutMe() {
             const Icon = item.icon;
             return (
               <ScrollReveal key={i} delay={i * 80}>
-                <div
-                  className="flex gap-4 p-6 bg-[var(--nude-50)] rounded-[12px] border border-[var(--border)] hover:shadow-md transition-shadow animate-radius"
-                >
-                  <div className="flex-shrink-0 w-12 h-12 bg-[var(--rose-100)] rounded-[12px] flex items-center justify-center animate-radius">
-                  <Icon className="w-6 h-6 text-[var(--primary)]" />
+                <div className="card-glass card-hover-landing flex gap-4 p-6">
+                  <div className="flex-shrink-0 w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
+                    <Icon className="w-6 h-6 text-[var(--emerald-cta)]" />
+                  </div>
+                  <div>
+                    <h3 className="font-['Inter'] font-semibold text-lg text-white mb-1">
+                      {item.title}
+                    </h3>
+                    <p className="font-['Inter'] text-[#D1E7E3] text-sm leading-relaxed">
+                      {item.text}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="font-['Inter'] font-semibold text-lg text-[var(--foreground)] mb-1">
-                    {item.title}
-                  </h3>
-                  <p className="font-['Inter'] text-[var(--muted-foreground)] text-sm leading-relaxed">
-                    {item.text}
-                  </p>
-                </div>
-              </div>
               </ScrollReveal>
             );
           })}

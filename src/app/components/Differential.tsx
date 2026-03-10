@@ -22,14 +22,14 @@ export function Differential() {
   ];
 
   return (
-    <section id="differential" className="py-20 px-4 md:px-8 bg-[var(--rose-powder-soft)]/60">
+    <section id="differential" className="py-20 px-4 md:px-8">
       <div className="max-w-4xl mx-auto">
         <ScrollReveal>
           <div className="text-center mb-12">
-            <div className="inline-block px-4 py-2 bg-white/80 rounded-[12px] mb-4 animate-radius">
-              <p className="text-sm font-['Inter'] text-[var(--primary)]">Qué aporto</p>
+            <div className="inline-block px-4 py-2 chip-skill mb-4">
+              <p className="text-sm font-['Inter'] font-medium">Qué aporto</p>
             </div>
-            <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl text-[var(--foreground)]">
+            <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white font-semibold">
               Valor agregado para el equipo
             </h2>
           </div>
@@ -40,13 +40,11 @@ export function Differential() {
             const Icon = item.icon;
             return (
               <ScrollReveal key={i} delay={i * 80}>
-                <div
-                  className="flex items-start gap-4 p-6 bg-white rounded-[12px] shadow-sm border border-[var(--border)] animate-radius"
-                >
-                  <div className="flex-shrink-0 w-12 h-12 bg-[var(--gold-100)] rounded-[12px] flex items-center justify-center animate-radius">
-                    <Icon className="w-6 h-6 text-[var(--primary)]" />
+                <div className="card-glass card-hover-landing flex items-start gap-4 p-6">
+                  <div className="flex-shrink-0 w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
+                    <Icon className="w-6 h-6 text-[var(--emerald-cta)]" />
                   </div>
-                  <p className="font-['Inter'] text-[var(--foreground)] leading-relaxed pt-1">
+                  <p className="font-['Inter'] text-[#D1E7E3] leading-relaxed pt-1">
                     {item.text}
                   </p>
                 </div>

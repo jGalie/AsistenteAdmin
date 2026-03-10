@@ -8,7 +8,7 @@ import { Footer } from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen font-['Inter']">
+    <div className="landing-root min-h-screen font-['Inter']">
       <Hero />
       <AboutMe />
       <Experience />
