@@ -6,7 +6,6 @@ import {
   Palette,
   ChartLine,
   FilePen,
-  Image,
   CalendarCheck,
   MessageCircle,
   Target,
@@ -24,10 +23,6 @@ const technicalSkills = [
   { name: 'Diseño UX/UI y prototipado de interfaces', icon: Palette },
   { name: 'Looker Studio para visualización de datos', icon: ChartLine },
   { name: 'Gestión de contenido digital', icon: FilePen },
-  {
-    name: 'Herramientas de edición: Canva, Photoshop, CapCut y Premiere Pro (nivel básico)',
-    icon: Image,
-  },
 ];
 
 const professionalSkills = [

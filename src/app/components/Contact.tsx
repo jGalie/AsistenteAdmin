@@ -48,7 +48,7 @@ export function Contact() {
               </div>
               <div className="text-left">
                 <p className="font-['Inter'] text-xs text-[#D1E7E3]/80">Teléfono</p>
-                <p className="font-['Inter'] font-medium text-white">54 9 3795031464</p>
+                <p className="font-['Inter'] font-medium text-white">54 9 3795 031464</p>
               </div>
             </a>
           </ScrollReveal>

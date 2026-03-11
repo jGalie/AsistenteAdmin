@@ -5,8 +5,9 @@ import { ScrollReveal } from './ScrollReveal';
 const experiences = [
   {
     icon: Layout,
-    title: 'Frontend · UX/UI Designer',
-    place: 'Paraná Studio (Emprendimiento)',
+    title: 'FRONTEND · UX/UI DESIGNER',
+    place: 'PARANÁ STUDIO (EMPRENDIMIENTO)',
+    reference: 'Ref: 3794-725842',
     period: '2025 – Diciembre a Actualidad',
     description:
       'Diseño y desarrollo de sitios web, landing pages y tiendas e-commerce priorizando usabilidad y estética visual. Maquetación frontend responsive con enfoque en experiencia de usuario (UX/UI). Participación en análisis de requerimientos, prototipado de interfaces y puesta en producción de proyectos digitales.',
@@ -23,8 +24,9 @@ const experiences = [
   },
   {
     icon: Calendar,
-    title: 'Secretaria Administrativa',
-    place: 'So Beauty Estética',
+    title: 'SECRETARIA ADMINISTRATIVA',
+    place: 'SO BEAUTY ESTETICA',
+    reference: 'Ref: 3624-314491',
     period: 'Nov 2022 – Mar 2023',
     description:
       'Gestión de agenda y coordinación de turnos mediante herramientas digitales. Atención y seguimiento de clientes a través de WhatsApp Business. Organización de documentación administrativa, elaboración de informes en Word y Looker Studio y asistencia en gestión de proveedores y pagos.',
@@ -105,6 +107,7 @@ export function Experience() {
                       </h3>
                       <p className="font-['Inter'] font-medium text-sm text-[#D1E7E3]">
                         {exp.place}
+                        {exp.reference ? ` | ${exp.reference}` : ''}
                       </p>
                       {exp.period ? (
                         <p className="font-['Inter'] text-xs text-[#D1E7E3]/80">
