@@ -81,7 +81,7 @@ export function Experience() {
             <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 font-semibold">
               Experiencia
             </h2>
-            <p className="font-['Inter'] text-lg text-[#D1E7E3] max-w-2xl mx-auto">
+            <p className="font-['Inter'] text-lg text-[#CFDFEA] max-w-2xl mx-auto">
               Gestión de tiendas online, análisis de datos, frontend y UX/UI.
             </p>
           </div>
@@ -99,32 +99,32 @@ export function Experience() {
                 >
                   <div className="flex items-start gap-4 flex-shrink-0">
                     <div className="flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center bg-[var(--chip-bg)]">
-                      <Icon className="w-6 h-6 text-[var(--emerald-cta)]" />
+                      <Icon className="w-6 h-6 text-[var(--ocean-cta)]" />
                     </div>
                     <div className="min-w-0 flex-1 space-y-0.5">
                       <h3 className="font-['Inter'] font-bold text-base sm:text-lg text-white leading-tight tracking-tight">
                         {exp.title}
                       </h3>
-                      <p className="font-['Inter'] font-medium text-sm text-[#D1E7E3]">
+                      <p className="font-['Inter'] font-medium text-sm text-[#CFDFEA]">
                         {exp.place}
                         {exp.reference ? ` | ${exp.reference}` : ''}
                       </p>
                       {exp.period ? (
-                        <p className="font-['Inter'] text-xs text-[#D1E7E3]/80">
+                        <p className="font-['Inter'] text-xs text-[#CFDFEA]/80">
                           {exp.period}
                         </p>
                       ) : null}
                     </div>
                   </div>
 
-                  <p className="font-['Inter'] text-[#D1E7E3] text-sm leading-relaxed md:line-clamp-4 flex-shrink-0">
+                  <p className="font-['Inter'] text-[#CFDFEA] text-sm leading-relaxed md:line-clamp-4 flex-shrink-0">
                     {exp.description}
                   </p>
 
                   <div className="flex-1 min-h-0 hidden md:block" aria-hidden="true" />
 
                   <div className="flex-shrink-0 md:mt-auto pt-4 border-t border-white/10">
-                    <p className="font-['Inter'] text-xs font-medium text-[#D1E7E3]/80 uppercase tracking-wide mb-2">
+                    <p className="font-['Inter'] text-xs font-medium text-[#CFDFEA]/80 uppercase tracking-wide mb-2">
                       Skills
                     </p>
                     <ul className="flex flex-wrap gap-2">

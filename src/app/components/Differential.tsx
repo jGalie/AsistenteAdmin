@@ -42,9 +42,9 @@ export function Differential() {
               <ScrollReveal key={i} delay={i * 80}>
                 <div className="card-glass card-hover-landing flex items-start gap-4 p-6">
                   <div className="flex-shrink-0 w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
-                    <Icon className="w-6 h-6 text-[var(--emerald-cta)]" />
+                    <Icon className="w-6 h-6 text-[var(--ocean-cta)]" />
                   </div>
-                  <p className="font-['Inter'] text-[#D1E7E3] leading-relaxed pt-1">
+                  <p className="font-['Inter'] text-[#CFDFEA] leading-relaxed pt-1">
                     {item.text}
                   </p>
                 </div>

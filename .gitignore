@@ -34,7 +34,8 @@ Desktop.ini
 
 # IDE / editores
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
 *.swp
 *.swo
 *~

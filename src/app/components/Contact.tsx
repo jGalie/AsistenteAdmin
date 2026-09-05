@@ -14,11 +14,11 @@ export function Contact() {
             Interesada en aportar organización, análisis de datos y gestión operativa en entornos de e-commerce.
           </h2>
 
-          <p className="font-['Inter'] text-lg text-[#D1E7E3] mb-4 max-w-2xl mx-auto">
+          <p className="font-['Inter'] text-lg text-[#CFDFEA] mb-4 max-w-2xl mx-auto">
             Cuento con experiencia trabajando con herramientas digitales, análisis de información y desarrollo de soluciones web orientadas a mejorar plataformas online y procesos digitales.
           </p>
 
-          <p className="font-['Inter'] text-lg text-[#D1E7E3] mb-10 max-w-2xl mx-auto">
+          <p className="font-['Inter'] text-lg text-[#CFDFEA] mb-10 max-w-2xl mx-auto">
             Disponible para contribuir con responsabilidad, aprendizaje constante y trabajo en equipo.
           </p>
         </ScrollReveal>
@@ -29,11 +29,11 @@ export function Contact() {
               href="mailto:juli.gauna09@gmail.com"
               className="card-glass card-hover-landing flex items-center justify-center gap-3 px-6 py-4 group"
             >
-              <div className="w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center group-hover:bg-[var(--emerald-cta)] transition-colors duration-200">
-                <Mail className="w-6 h-6 text-[var(--emerald-cta)] group-hover:text-[var(--emerald-deep)] transition-colors" />
+              <div className="w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center group-hover:bg-[var(--ocean-cta)] transition-colors duration-200">
+                <Mail className="w-6 h-6 text-[var(--ocean-cta)] group-hover:text-[var(--ocean-deep)] transition-colors" />
               </div>
               <div className="text-left">
-                <p className="font-['Inter'] text-xs text-[#D1E7E3]/80">Email</p>
+                <p className="font-['Inter'] text-xs text-[#CFDFEA]/80">Email</p>
                 <p className="font-['Inter'] font-medium text-white">juli.gauna09@gmail.com</p>
               </div>
             </a>
@@ -43,11 +43,11 @@ export function Contact() {
               href="tel:3795031464"
               className="card-glass card-hover-landing flex items-center justify-center gap-3 px-6 py-4 group"
             >
-              <div className="w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center group-hover:bg-[var(--emerald-cta)] transition-colors duration-200">
-                <Phone className="w-6 h-6 text-[var(--emerald-cta)] group-hover:text-[var(--emerald-deep)] transition-colors" />
+              <div className="w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center group-hover:bg-[var(--ocean-cta)] transition-colors duration-200">
+                <Phone className="w-6 h-6 text-[var(--ocean-cta)] group-hover:text-[var(--ocean-deep)] transition-colors" />
               </div>
               <div className="text-left">
-                <p className="font-['Inter'] text-xs text-[#D1E7E3]/80">Teléfono</p>
+                <p className="font-['Inter'] text-xs text-[#CFDFEA]/80">Teléfono</p>
                 <p className="font-['Inter'] font-medium text-white">54 9 3795 031464</p>
               </div>
             </a>

@@ -46,7 +46,7 @@ export function Skills() {
             <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 font-semibold">
               Habilidades
             </h2>
-            <p className="font-['Inter'] text-lg text-[#D1E7E3] max-w-2xl mx-auto">
+            <p className="font-['Inter'] text-lg text-[#CFDFEA] max-w-2xl mx-auto">
               Competencias alineadas al área e-commerce, análisis de datos y experiencia de usuario.
             </p>
           </div>
@@ -56,7 +56,7 @@ export function Skills() {
           <ScrollReveal delay={100}>
             <div>
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-1 h-8 bg-[var(--emerald-cta)] rounded-full" />
+                <div className="w-1 h-8 bg-[var(--ocean-cta)] rounded-full" />
                 <h3 className="font-['Poppins'] text-2xl md:text-3xl text-white font-semibold">
                   Habilidades técnicas
                 </h3>
@@ -68,7 +68,7 @@ export function Skills() {
                     <ScrollReveal key={index} delay={150 + index * 50}>
                       <div className="card-glass card-hover-landing p-4 flex items-center gap-4">
                         <div className="flex-shrink-0 w-10 h-10 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
-                          <Icon className="w-5 h-5 text-[var(--emerald-cta)]" />
+                          <Icon className="w-5 h-5 text-[var(--ocean-cta)]" />
                         </div>
                         <span className="font-['Inter'] text-[15px] text-white leading-snug">
                           {skill.name}
@@ -84,7 +84,7 @@ export function Skills() {
           <ScrollReveal delay={150}>
             <div>
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-1 h-8 bg-[var(--emerald-cta)] rounded-full" />
+                <div className="w-1 h-8 bg-[var(--ocean-cta)] rounded-full" />
                 <h3 className="font-['Poppins'] text-2xl md:text-3xl text-white font-semibold">
                   Habilidades profesionales
                 </h3>
@@ -96,7 +96,7 @@ export function Skills() {
                     <ScrollReveal key={index} delay={200 + index * 50}>
                       <div className="card-glass card-hover-landing p-4 flex items-center gap-4">
                         <div className="flex-shrink-0 w-10 h-10 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
-                          <Icon className="w-5 h-5 text-[var(--emerald-cta)]" />
+                          <Icon className="w-5 h-5 text-[var(--ocean-cta)]" />
                         </div>
                         <span className="font-['Inter'] text-[15px] text-white leading-snug">
                           {skill.name}

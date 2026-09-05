@@ -36,7 +36,7 @@ export function AboutMe() {
             <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 font-semibold">
               Perfil Profesional
             </h2>
-            <p className="font-['Inter'] text-lg text-[#D1E7E3] max-w-2xl mx-auto">
+            <p className="font-['Inter'] text-lg text-[#CFDFEA] max-w-2xl mx-auto">
               Organización, responsabilidad y conocimiento del rubro belleza para sumar al equipo.
             </p>
           </div>
@@ -49,13 +49,13 @@ export function AboutMe() {
               <ScrollReveal key={i} delay={i * 80}>
                 <div className="card-glass card-hover-landing flex gap-4 p-6">
                   <div className="flex-shrink-0 w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
-                    <Icon className="w-6 h-6 text-[var(--emerald-cta)]" />
+                    <Icon className="w-6 h-6 text-[var(--ocean-cta)]" />
                   </div>
                   <div>
                     <h3 className="font-['Inter'] font-semibold text-lg text-white mb-1">
                       {item.title}
                     </h3>
-                    <p className="font-['Inter'] text-[#D1E7E3] text-sm leading-relaxed">
+                    <p className="font-['Inter'] text-[#CFDFEA] text-sm leading-relaxed">
                       {item.text}
                     </p>
                   </div>
