@@ -1,43 +1,31 @@
-import { GraduationCap, Award } from 'lucide-react';
+import { GraduationCap } from 'lucide-react';
+import { ScrollReveal } from './ScrollReveal';
 
 export function Education() {
   return (
-    <section id="education" className="py-20 px-4 md:px-8 bg-white">
+    <section id="education" aria-labelledby="education-title" className="py-20 px-4 md:px-8">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-16">
-          <div className="inline-block px-4 py-2 bg-[var(--rose-100)] rounded-full mb-4">
-            <p className="text-sm font-['Poppins'] text-[var(--primary)]">Educación</p>
-          </div>
-          <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl text-[var(--foreground)] mb-4">
-            Formación
+        <ScrollReveal>
+          <h2 id="education-title" className="text-center font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-12 font-semibold">
+            Formación académica
           </h2>
-        </div>
+        </ScrollReveal>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-gradient-to-br from-[var(--rose-50)] to-white rounded-2xl p-8 border-2 border-[var(--primary)] shadow-lg">
-            <div className="w-16 h-16 bg-[var(--primary)] rounded-xl flex items-center justify-center mb-6">
-              <GraduationCap className="w-8 h-8 text-white" />
+        <ScrollReveal>
+          <article className="card-glass flex items-start gap-4 p-6 md:p-8">
+            <div className="shrink-0 w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
+              <GraduationCap className="w-6 h-6 text-[var(--ocean-cta)]" />
             </div>
-            <h3 className="font-['Playfair_Display'] text-2xl text-[var(--foreground)] mb-3">
-              Estudios en Sistemas
-            </h3>
-            <p className="font-['Poppins'] text-[var(--muted-foreground)]">
-              Formación en tecnología que me brinda una ventaja adicional en el manejo de herramientas digitales y adaptación a nuevos sistemas.
-            </p>
-          </div>
-
-          <div className="bg-gradient-to-br from-[var(--gold-50)] to-white rounded-2xl p-8 border-2 border-[var(--gold-300)] shadow-lg">
-            <div className="w-16 h-16 bg-[var(--gold-300)] rounded-xl flex items-center justify-center mb-6">
-              <Award className="w-8 h-8 text-white" />
+            <div>
+              <h3 className="font-['Poppins'] text-xl text-white mb-2 font-semibold">
+                Licenciatura en Sistemas de la Información
+              </h3>
+              <p className="font-['Inter'] text-[#CFDFEA] leading-relaxed">
+                Esta formación me ayuda a analizar cómo se realizan las tareas, organizar la información y detectar oportunidades para digitalizar registros y automatizar procesos administrativos.
+              </p>
             </div>
-            <h3 className="font-['Playfair_Display'] text-2xl text-[var(--foreground)] mb-3">
-              Perfil Administrativo
-            </h3>
-            <p className="font-['Poppins'] text-[var(--muted-foreground)]">
-              Enfoque principal en tareas administrativas, gestión y atención al cliente, complementado con conocimientos técnicos.
-            </p>
-          </div>
-        </div>
+          </article>
+        </ScrollReveal>
       </div>
     </section>
   );

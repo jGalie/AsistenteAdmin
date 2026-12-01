@@ -1,4 +1,4 @@
-import { Calendar, UserCheck, Sparkles, Package } from 'lucide-react';
+import { Calendar, UserCheck, FileSpreadsheet, FolderOpen } from 'lucide-react';
 import { ScrollReveal } from './ScrollReveal';
 
 export function AboutMe() {
@@ -6,22 +6,22 @@ export function AboutMe() {
     {
       icon: Calendar,
       title: 'Organización y responsabilidad',
-      text: 'Manejo de agenda y turnos con criterio, priorizando un flujo ordenado y atención personalizada.',
+      text: 'Coordiné agendas y turnos con herramientas digitales y organicé documentación administrativa.',
     },
     {
       icon: UserCheck,
-      title: 'Atención personalizada',
-      text: 'Enfoque en cada clienta, asesoramiento y comunicación clara en cada contacto.',
+      title: 'Atención y seguimiento de clientes',
+      text: 'Atendí consultas y realicé seguimiento por WhatsApp Business.',
     },
     {
-      icon: Sparkles,
-      title: 'Conocimiento en técnicas de uñas',
-      text: 'Formación práctica en kapping, semipermanente, esculpidas y soft gel. Manejo de productos y tiempos de servicio.',
+      icon: FileSpreadsheet,
+      title: 'Excel y automatización',
+      text: 'Automaticé cálculos y preparé reportes para el seguimiento de inventarios, finanzas y clientes.',
     },
     {
-      icon: Package,
-      title: 'Productos y tiempos',
-      text: 'Comprensión real de duraciones y necesidades de cada servicio para coordinar la agenda con criterio técnico.',
+      icon: FolderOpen,
+      title: 'Soporte a la gestión',
+      text: 'Puedo aplicar mi experiencia con registros y planillas al seguimiento de compras, presupuestos y vencimientos, y aportar información ordenada para apoyar a la dirección.',
     },
   ];
 
@@ -30,14 +30,11 @@ export function AboutMe() {
       <div className="max-w-7xl mx-auto">
         <ScrollReveal>
           <div className="text-center mb-16">
-            <div className="inline-block px-4 py-2 chip-skill mb-4">
-              <p className="text-sm font-['Inter'] font-medium">Perfil profesional</p>
-            </div>
             <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 font-semibold">
-              Perfil Profesional
+              Perfil profesional
             </h2>
             <p className="font-['Inter'] text-lg text-[#CFDFEA] max-w-2xl mx-auto">
-              Organización, responsabilidad y conocimiento del rubro belleza para sumar al equipo.
+              Tengo experiencia administrativa y formación en Sistemas de la Información. Organizo registros y agendas, analizo datos y uso herramientas digitales para simplificar tareas recurrentes.
             </p>
           </div>
         </ScrollReveal>

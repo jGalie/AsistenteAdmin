@@ -8,7 +8,7 @@ export function Footer() {
           <div className="flex flex-col items-center justify-center text-center space-y-4">
             <h3 className="font-['Poppins'] text-2xl font-semibold">Julieta I. Gauna</h3>
             <p className="font-['Inter'] text-[#CFDFEA] max-w-md">
-              Postulación Área E-Commerce — gestión de plataformas digitales, análisis de datos y optimización de procesos online.
+              Gestión administrativa · Corrientes Capital
             </p>
             <div className="pt-6 border-t border-white/10 w-full max-w-md">
               <p className="font-['Inter'] text-sm text-[#CFDFEA]/80">

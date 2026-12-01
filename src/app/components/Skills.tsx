@@ -3,9 +3,9 @@ import {
   ChartBar,
   FileSpreadsheet,
   Code2,
-  Palette,
+  FileText,
+  Package,
   ChartLine,
-  FilePen,
   CalendarCheck,
   MessageCircle,
   Target,
@@ -16,18 +16,18 @@ import {
 import { ScrollReveal } from './ScrollReveal';
 
 const technicalSkills = [
-  { name: 'Gestión y optimización de tiendas online', icon: Store },
-  { name: 'Análisis de datos y generación de reportes', icon: ChartBar },
-  { name: 'Excel avanzado para control y automatización', icon: FileSpreadsheet },
-  { name: 'Maquetación frontend responsive', icon: Code2 },
-  { name: 'Diseño UX/UI y prototipado de interfaces', icon: Palette },
-  { name: 'Looker Studio para visualización de datos', icon: ChartLine },
-  { name: 'Gestión de contenido digital', icon: FilePen },
+  { name: 'Excel avanzado y automatización de planillas', icon: FileSpreadsheet },
+  { name: 'Análisis de datos y elaboración de reportes', icon: ChartBar },
+  { name: 'Informes y documentación en Word', icon: FileText },
+  { name: 'Visualización de datos con Looker Studio', icon: ChartLine },
+  { name: 'Registros de inventarios, finanzas y clientes', icon: Package },
+  { name: 'Gestión de tiendas y contenido digital', icon: Store },
+  { name: 'Frontend responsive, diseño UX/UI y prototipado', icon: Code2 },
 ];
 
 const professionalSkills = [
-  { name: 'Organización y responsabilidad', icon: CalendarCheck },
-  { name: 'Comunicación efectiva', icon: MessageCircle },
+  { name: 'Organización, planificación y responsabilidad', icon: CalendarCheck },
+  { name: 'Comunicación clara y atención al cliente', icon: MessageCircle },
   { name: 'Orientación a resultados', icon: Target },
   { name: 'Capacidad de aprendizaje rápido', icon: BookOpen },
   { name: 'Trabajo en equipo', icon: Users },
@@ -47,7 +47,7 @@ export function Skills() {
               Habilidades
             </h2>
             <p className="font-['Inter'] text-lg text-[#CFDFEA] max-w-2xl mx-auto">
-              Competencias alineadas al área e-commerce, análisis de datos y experiencia de usuario.
+              Herramientas y habilidades para organizar la operación diaria y dar seguimiento a la información.
             </p>
           </div>
         </ScrollReveal>
@@ -58,7 +58,7 @@ export function Skills() {
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-1 h-8 bg-[var(--ocean-cta)] rounded-full" />
                 <h3 className="font-['Poppins'] text-2xl md:text-3xl text-white font-semibold">
-                  Habilidades técnicas
+                  Herramientas y gestión de datos
                 </h3>
               </div>
               <div className="space-y-3">
