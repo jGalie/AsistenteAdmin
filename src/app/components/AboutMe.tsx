@@ -1,66 +1,42 @@
-import { Calendar, UserCheck, FileSpreadsheet, FolderOpen } from 'lucide-react';
-import { ScrollReveal } from './ScrollReveal';
+import { FolderOpen, SearchCheck, Workflow, RefreshCw } from 'lucide-react';
+
+const strengths = [
+  {
+    icon: FolderOpen,
+    title: 'Organización y gestión de información',
+    description: 'Ordeno la información para que sea fácil de consultar y establezco prioridades cuando coinciden varias tareas o plazos.',
+  },
+  {
+    icon: SearchCheck,
+    title: 'Pensamiento analítico',
+    description: 'Reviso la consistencia de los datos, identifico discrepancias y analizo su origen antes de decidir cómo resolverlas.',
+  },
+  {
+    icon: Workflow,
+    title: 'Optimización de procesos',
+    description: 'Identifico pasos repetitivos que se pueden simplificar y resuelvo imprevistos con autonomía, teniendo en cuenta su impacto en el equipo.',
+  },
+  {
+    icon: RefreshCw,
+    title: 'Adaptabilidad tecnológica',
+    description: 'Aprendo nuevos sistemas a partir de los procedimientos del equipo. Comunico dudas y cambios con claridad para facilitar la coordinación.',
+  },
+];
 
 export function AboutMe() {
-  const points = [
-    {
-      icon: Calendar,
-      title: 'Organización y responsabilidad',
-      text: 'Coordiné agendas y turnos con herramientas digitales y organicé documentación administrativa.',
-    },
-    {
-      icon: UserCheck,
-      title: 'Atención y seguimiento de clientes',
-      text: 'Atendí consultas y realicé seguimiento por WhatsApp Business.',
-    },
-    {
-      icon: FileSpreadsheet,
-      title: 'Excel y automatización',
-      text: 'Automaticé cálculos y preparé reportes para el seguimiento de inventarios, finanzas y clientes.',
-    },
-    {
-      icon: FolderOpen,
-      title: 'Soporte a la gestión',
-      text: 'Puedo aplicar mi experiencia con registros y planillas al seguimiento de compras, presupuestos y vencimientos, y aportar información ordenada para apoyar a la dirección.',
-    },
-  ];
-
   return (
-    <section id="about" className="py-20 px-4 md:px-8">
-      <div className="max-w-7xl mx-auto">
-        <ScrollReveal>
-          <div className="text-center mb-16">
-            <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 font-semibold">
-              Perfil profesional
-            </h2>
-            <p className="font-['Inter'] text-lg text-[#CFDFEA] max-w-2xl mx-auto">
-              Tengo experiencia administrativa y formación en Sistemas de la Información. Organizo registros y agendas, analizo datos y uso herramientas digitales para simplificar tareas recurrentes.
-            </p>
-          </div>
-        </ScrollReveal>
-
-        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          {points.map((item, i) => {
-            const Icon = item.icon;
-            return (
-              <ScrollReveal key={i} delay={i * 80}>
-                <div className="card-glass card-hover-landing flex gap-4 p-6">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center">
-                    <Icon className="w-6 h-6 text-[var(--ocean-cta)]" />
-                  </div>
-                  <div>
-                    <h3 className="font-['Inter'] font-semibold text-lg text-white mb-1">
-                      {item.title}
-                    </h3>
-                    <p className="font-['Inter'] text-[#CFDFEA] text-sm leading-relaxed">
-                      {item.text}
-                    </p>
-                  </div>
-                </div>
-              </ScrollReveal>
-            );
-          })}
-        </div>
+    <section id="about" aria-labelledby="about-title" className="landing-section">
+      <h2 id="about-title" className="landing-heading">Perfil profesional</h2>
+      <div className="grid gap-4 sm:grid-cols-2">
+        {strengths.map(({ icon: Icon, title, description }) => (
+          <article key={title} className="card-glass flex items-start gap-3 p-5">
+            <Icon aria-hidden="true" className="mt-1 size-6 shrink-0 text-[var(--ocean-cta)]" />
+            <div>
+              <h3 className="font-semibold text-white">{title}</h3>
+              <p className="mt-1 leading-relaxed text-[#CFDFEA]">{description}</p>
+            </div>
+          </article>
+        ))}
       </div>
     </section>
   );

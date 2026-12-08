@@ -1,63 +1,31 @@
-import { Send, Mail, Phone } from 'lucide-react';
-import { ScrollReveal } from './ScrollReveal';
+import { Mail, MessageCircle, Phone } from 'lucide-react';
+
+const contactLinks = [
+  { icon: Mail, label: 'Correo electrónico', detail: 'juli.gauna09@gmail.com', href: 'mailto:juli.gauna09@gmail.com' },
+  { icon: Phone, label: 'Teléfono', detail: '+54 9 3795 031464', href: 'tel:+5493795031464' },
+  { icon: MessageCircle, label: 'WhatsApp', detail: 'Enviar mensaje', href: 'https://wa.me/5493795031464' },
+];
 
 export function Contact() {
   return (
-    <section id="contact" className="py-20 px-4 md:px-8">
-      <div className="max-w-4xl mx-auto text-center">
-        <ScrollReveal>
-          <h2 className="font-['Poppins'] text-3xl md:text-4xl lg:text-[36px] text-white mb-4 leading-tight font-semibold">
-            Contacto
-          </h2>
-
-          <p className="font-['Inter'] text-lg text-[#CFDFEA] mb-10 max-w-2xl mx-auto">
-            Podés contactarme para conversar sobre oportunidades en gestión administrativa, soporte a la dirección y análisis de datos.
-          </p>
-        </ScrollReveal>
-
-        <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-10">
-          <ScrollReveal delay={80}>
-            <a
-              href="mailto:juli.gauna09@gmail.com"
-              className="card-glass card-hover-landing flex items-center justify-center gap-3 px-6 py-4 group"
-            >
-              <div className="w-12 h-12 shrink-0 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center group-hover:bg-[var(--ocean-cta)] transition-colors duration-200">
-                <Mail className="w-6 h-6 text-[var(--ocean-cta)] group-hover:text-[var(--ocean-deep)] transition-colors" />
-              </div>
-              <div className="min-w-0 text-left">
-                <p className="font-['Inter'] text-xs text-[#CFDFEA]/80">Email</p>
-                <p className="font-['Inter'] font-medium text-white break-all">juli.gauna09@gmail.com</p>
-              </div>
+    <section id="contact" aria-labelledby="contact-title" className="landing-section">
+      <h2 id="contact-title" className="landing-heading">Contacto</h2>
+      <p className="mb-5 max-w-2xl leading-relaxed text-[#CFDFEA]">
+        Podés contactarme por oportunidades en gestión administrativa, procesamiento de información y sistemas de gestión empresarial.
+      </p>
+      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {contactLinks.map(({ icon: Icon, label, detail, href }) => (
+          <li key={label} className="min-w-0">
+            <a href={href} className="card-glass card-hover-landing flex h-full items-center gap-3 p-4">
+              <Icon aria-hidden="true" className="size-6 shrink-0 text-[var(--ocean-cta)]" />
+              <span className="min-w-0">
+                <span className="block font-semibold text-white">{label}</span>
+                <span className="block break-words text-sm text-[#CFDFEA]">{detail}</span>
+              </span>
             </a>
-          </ScrollReveal>
-          <ScrollReveal delay={160}>
-            <a
-              href="tel:+543795031464"
-              className="card-glass card-hover-landing flex items-center justify-center gap-3 px-6 py-4 group"
-            >
-              <div className="w-12 h-12 shrink-0 bg-[var(--chip-bg)] rounded-xl flex items-center justify-center group-hover:bg-[var(--ocean-cta)] transition-colors duration-200">
-                <Phone className="w-6 h-6 text-[var(--ocean-cta)] group-hover:text-[var(--ocean-deep)] transition-colors" />
-              </div>
-              <div className="min-w-0 text-left">
-                <p className="font-['Inter'] text-xs text-[#CFDFEA]/80">Teléfono</p>
-                <p className="font-['Inter'] font-medium text-white">+54 3795 031464</p>
-              </div>
-            </a>
-          </ScrollReveal>
-        </div>
-
-        <ScrollReveal delay={200}>
-          <a
-            href="https://wa.me/543795031464"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary-landing inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-['Inter'] font-semibold"
-          >
-            <Send className="w-5 h-5" />
-            Escribir por WhatsApp
-          </a>
-        </ScrollReveal>
-      </div>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

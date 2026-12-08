@@ -1,23 +1,7 @@
-import { ScrollReveal } from './ScrollReveal';
-
 export function Footer() {
   return (
-    <footer className="bg-[var(--ocean-deep)] border-t border-white/10 text-white py-12 px-4 md:px-8">
-      <div className="max-w-7xl mx-auto">
-        <ScrollReveal>
-          <div className="flex flex-col items-center justify-center text-center space-y-4">
-            <h3 className="font-['Poppins'] text-2xl font-semibold">Julieta I. Gauna</h3>
-            <p className="font-['Inter'] text-[#CFDFEA] max-w-md">
-              Gestión administrativa · Corrientes Capital
-            </p>
-            <div className="pt-6 border-t border-white/10 w-full max-w-md">
-              <p className="font-['Inter'] text-sm text-[#CFDFEA]/80">
-                © 2026
-              </p>
-            </div>
-          </div>
-        </ScrollReveal>
-      </div>
+    <footer className="mt-4 border-t border-white/10 bg-[var(--ocean-deep)] px-4 py-6 text-center text-sm text-[#CFDFEA]">
+      <p><span className="font-semibold text-white">Julieta I. Gauna</span> · Corrientes Capital</p>
     </footer>
   );
 }

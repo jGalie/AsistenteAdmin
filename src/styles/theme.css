@@ -309,3 +309,40 @@
   transform: translateY(-2px);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
 }
+.landing-section {
+  padding-block: clamp(1.5rem, 3vw, 2.75rem);
+  scroll-margin-block-start: 1rem;
+}
+
+.landing-heading {
+  margin-block-end: 1.125rem;
+  color: white;
+  font: 600 clamp(1.5rem, 3.5vw, 2rem) / 1.2 Poppins, sans-serif;
+}
+
+.landing-list {
+  display: grid;
+  gap: 0.5rem;
+  padding-inline-start: 1.125rem;
+  color: #cfdfea;
+  list-style: disc;
+  line-height: 1.5;
+}
+
+.landing-list li::marker {
+  color: var(--ocean-cta);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-root {
+    background-attachment: scroll;
+  }
+
+  .landing-root :is(.btn-primary-landing, .card-hover-landing) {
+    transition: none;
+  }
+
+  .landing-root :is(.btn-primary-landing, .card-hover-landing):hover {
+    transform: none;
+  }
+}
